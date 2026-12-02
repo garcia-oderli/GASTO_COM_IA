@@ -1,5 +1,11 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": true, 
+  "rewrites": [
+    {
+      "source": "/supabase/:path*",
+      "destination": "https://vfrgmjhguzukraqsmduo.supabase.co/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/manifest.json",
